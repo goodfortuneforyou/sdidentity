@@ -18,6 +18,7 @@ app.get('/api/getGuestyAccessToken', (req, res) => {
     });
 });
 
+
 // API route to get the last 10 reservations
 app.get('/api/reservations', (req, res, next) => {
     //newFunction();
